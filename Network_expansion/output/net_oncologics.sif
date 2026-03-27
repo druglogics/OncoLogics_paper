@@ -1,0 +1,390 @@
+# Reference PMID: SIF file
+mTOR_c2	stimulation	AKT1
+# Reference PMID: SIF file; 9712898; 9712898
+MAP3K1	stimulation	MAP2K4
+# Reference PMID: SIF file
+MAP3K1	stimulation	MEK_f
+# Reference PMID: SIF file; 11062067; 9724739; 11062067; 9724739
+MAP2K4	stimulation	MAPK8
+# Reference PMID: SIF file; 10551811; 10551811
+MAPK8	stimulation	MYC
+# Reference PMID: SIF file; 8137421; 8137421
+MAPK8	stimulation	JUN
+# Reference PMID: SIF file
+MAPK8	stimulation	STAT3
+# Reference PMID: SIF file
+LRP5	inhibition	GSK3B
+# Reference PMID: SIF file
+IRS2	stimulation	mTOR_c2
+# Reference PMID: SIF file
+IRS2	stimulation	PIK3CA
+# Reference PMID: SIF file
+PTEN	inhibition	PIK3CA
+# Reference PMID: SIF file
+ERBB2	stimulation	KRAS
+# Reference PMID: SIF file
+IGF1R	stimulation	IRS2
+# Reference PMID: SIF file; 16293724; 12167717; 19573809; 9346240; 16293724; 12167717; 19573809; 9346240
+PIK3CA	stimulation	AKT1
+# Reference PMID: SIF file
+BRAF	stimulation	MEK_f
+# Reference PMID: SIF file
+KRAS	stimulation	PIK3CA
+# Reference PMID: SIF file
+KRAS	stimulation	BRAF
+# Reference PMID: SIF file
+EGFR	stimulation	MAP3K1
+# Reference PMID: SIF file
+EGFR	stimulation	PIK3CA
+# Reference PMID: SIF file
+EGFR	stimulation	KRAS
+# Reference PMID: SIF file; 18097445; 18097445
+BAK1	stimulation	CYCS
+# Reference PMID: SIF file
+GSK3B	inhibition	mTOR_c1
+# Reference PMID: SIF file
+GSK3B	stimulation	TP53
+# Reference PMID: SIF file
+GSK3B	stimulation	CDKN1B
+# Reference PMID: SIF file
+GSK3B	inhibition	CDKN1A
+# Reference PMID: SIF file
+GSK3B	stimulation	BAX
+# Reference PMID: SIF file
+GSK3B	stimulation	APC
+# Reference PMID: SIF file; 14563837; 16023596; 11018017; 14563837; 16023596; 11018017
+GSK3B	inhibition	MYC
+# Reference PMID: SIF file
+GSK3B	inhibition	CyclinD_CDK4_6
+# Reference PMID: SIF file
+GSK3B	inhibition	CDC25A
+# Reference PMID: SIF file; 23579495; 10318824; 9734785; 10581160; 23579495; 10318824; 9734785; 10581160
+GSK3B	stimulation	AXIN1
+# Reference PMID: SIF file; 1846781; 16023596; 1846781; 16023596
+GSK3B	inhibition	JUN
+# Reference PMID: SIF file
+JUN	stimulation	CCND1_rna
+# Reference PMID: SIF file
+JUN	inhibition	SMAD3
+# Reference PMID: SIF file
+FOS	stimulation	JUN
+# Reference PMID: SIF file
+FOS	stimulation	CCND1_rna
+# Reference PMID: SIF file
+LEF1	stimulation	MYC
+# Reference PMID: SIF file
+AXIN1	inhibition	CTNNB1
+# Reference PMID: SIF file; 23151663; 15735151; 21078818; 23151663; 15735151; 21078818
+CTNNB1	stimulation	LEF1
+# Reference PMID: SIF file
+CTNNB1	stimulation	MYC
+# Reference PMID: SIF file
+APC	stimulation	AXIN1
+# Reference PMID: SIF file
+APC	inhibition	CTNNB1
+# Reference PMID: SIF file
+STAT3	stimulation	CCND1_rna
+# Reference PMID: SIF file
+STAT3	stimulation	BIRC5_rna
+# Reference PMID: SIF file
+RPS6K_f	inhibition	GSK3B
+# Reference PMID: SIF file
+RPS6K_f	stimulation	FOS
+# Reference PMID: SIF file
+RPS6K_f	inhibition	BAD
+# Reference PMID: SIF file
+RPS6K_f	stimulation	CREB1
+# Reference PMID: SIF file
+mTOR_c1	inhibition	IRS2
+# Reference PMID: SIF file
+mTOR_c1	stimulation	STAT3
+# Reference PMID: SIF file
+mTOR_c1	stimulation	RPS6K_f
+# Reference PMID: SIF file
+mTOR_c1	stimulation	MYC
+# Reference PMID: SIF file
+SMAD3	stimulation	CDKN1B
+# Reference PMID: SIF file
+SMAD3	stimulation	CDKN1A
+# Reference PMID: SIF file
+SMAD3	stimulation	BCL2L11
+# Reference PMID: SIF file
+SMAD3	inhibition	BCL2_rna
+# Reference PMID: SIF file
+SMAD3	inhibition	CDC25A
+# Reference PMID: SIF file
+SMAD3	inhibition	MYC
+# Reference PMID: SIF file
+CDKN1B	inhibition	CyclinD_CDK4_6
+# Reference PMID: SIF file
+CDKN1B	inhibition	CyclinE_CDK2
+# Reference PMID: SIF file
+CDKN2A	inhibition	CyclinE_CDK2
+# Reference PMID: SIF file
+CDKN2A	stimulation	TP53
+# Reference PMID: SIF file
+CDKN2A	inhibition	MDM2
+# Reference PMID: SIF file
+CDKN2A	inhibition	CyclinD_CDK4_6
+# Reference PMID: SIF file
+CDKN1A	stimulation	RB1
+# Reference PMID: SIF file
+CDKN1A	inhibition	CyclinD_CDK4_6
+# Reference PMID: SIF file
+CDKN1A	inhibition	CDC25A
+# Reference PMID: SIF file
+CDKN1A	inhibition	CyclinB_CDK1
+# Reference PMID: SIF file
+CDKN1A	inhibition	CyclinE_CDK2
+# Reference PMID: SIF file
+CDC25A	stimulation	CyclinD_CDK4_6
+# Reference PMID: SIF file
+CDC25A	stimulation	CyclinB_CDK1
+# Reference PMID: SIF file
+CDC25A	stimulation	CyclinE_CDK2
+# Reference PMID: SIF file
+CREB1	stimulation	BCL2L1
+# Reference PMID: SIF file
+CREB1	stimulation	CTNNB1
+# Reference PMID: SIF file
+CREB1	stimulation	BCL2_rna
+# Reference PMID: SIF file
+CREB1	stimulation	FOS
+# Reference PMID: SIF file
+AKT1	stimulation	mTOR_c1
+# Reference PMID: SIF file
+AKT1	stimulation	CTNNB1
+# Reference PMID: SIF file; 11504915; 15169778; 11504915; 15169778
+AKT1	stimulation	MDM2
+# Reference PMID: SIF file; 9373175; 23552696; 15829723; 9373175; 23552696; 15829723
+AKT1	inhibition	GSK3B
+# Reference PMID: SIF file
+AKT1	stimulation	CREB1
+# Reference PMID: SIF file; 12042314; 14967450; 23400686; 18570873; 12042314; 14967450; 23400686; 18570873
+AKT1	inhibition	CDKN1B
+# Reference PMID: SIF file
+AKT1	inhibition	SMAD3
+# Reference PMID: SIF file; 9381178; 9346240; 9381178; 9346240
+AKT1	inhibition	BAD
+# Reference PMID: SIF file
+AKT1	stimulation	XIAP
+# Reference PMID: SIF file
+AKT1	inhibition	CDKN1A
+# Reference PMID: SIF file; 19188143; 19951971; 21798082; 19188143; 19951971; 21798082
+AKT1	inhibition	FOXO3
+# Reference PMID: SIF file
+ERK_f	inhibition	BRAF
+# Reference PMID: SIF file
+ERK_f	stimulation	mTOR_c1
+# Reference PMID: SIF file
+ERK_f	stimulation	STAT3
+# Reference PMID: SIF file
+ERK_f	inhibition	FOXO3
+# Reference PMID: SIF file
+ERK_f	inhibition	GSK3B
+# Reference PMID: SIF file
+ERK_f	stimulation	MYC
+# Reference PMID: SIF file
+ERK_f	stimulation	RPS6K_f
+# Reference PMID: SIF file
+ERK_f	inhibition	CDKN1A
+# Reference PMID: SIF file
+ERK_f	stimulation	FOS
+# Reference PMID: SIF file
+ERK_f	stimulation	E2F1
+# Reference PMID: SIF file
+ERK_f	inhibition	SMAD3
+# Reference PMID: SIF file
+ERK_f	stimulation	BCL2
+# Reference PMID: SIF file
+ERK_f	inhibition	BAD
+# Reference PMID: SIF file
+MEK_f	stimulation	ERK_f
+# Reference PMID: SIF file
+BCL2L11	stimulation	BAK1
+# Reference PMID: SIF file; 11997495; 17289999; 12242151; 22492984; 11997495; 17289999; 12242151; 22492984
+BCL2L11	stimulation	BAX
+# Reference PMID: SIF file; 18498746; 15694340; 18498746; 15694340
+BCL2L11	inhibition	BCL2
+# Reference PMID: SIF file; 18498746; 15694340; 18498746; 15694340
+BCL2L11	inhibition	BCL2L1
+# Reference PMID: SIF file; 10929711; 17546047; 10929711; 17546047
+DIABLO	inhibition	BIRC5
+# Reference PMID: SIF file; 11583623; 10929711; 14523016; 11583623; 10929711; 14523016
+DIABLO	inhibition	XIAP
+# Reference PMID: SIF file
+XIAP	inhibition	DIABLO
+# Reference PMID: SIF file; 11583623; 11447297; 10548111; 11583623; 11447297; 10548111
+XIAP	inhibition	CASP3
+# Reference PMID: SIF file; 12620238; 9545235; 11242052; 12620238; 9545235; 11242052
+XIAP	inhibition	CASP9
+# Reference PMID: SIF file
+CASP9	stimulation	Antisurvival
+# Reference PMID: SIF file; 9390557; 15657060; 9390557; 15657060
+CASP9	stimulation	CASP3
+# Reference PMID: SIF file
+CASP3	stimulation	Antisurvival
+# Reference PMID: SIF file; 15829969; 15907471; 9267021; 16977332; 15829969; 15907471; 9267021; 16977332
+CYCS	stimulation	APAF1
+# Reference PMID: SIF file
+CYCS	stimulation	CASP9
+# Reference PMID: SIF file; 15829969; 9390557; 15829969; 9390557
+APAF1	stimulation	CASP9
+# Reference PMID: SIF file; 17289999; 12242151; 11175253; 17289999; 12242151; 11175253
+BID	stimulation	BAK1
+# Reference PMID: SIF file; 10629050; 17289999; 12242151; 15574335; 10629050; 17289999; 12242151; 15574335
+BID	stimulation	BAX
+# Reference PMID: SIF file
+BID	inhibition	BCL2L1
+# Reference PMID: SIF file; 15694340; 7834748; 15694340; 7834748
+BAD	inhibition	BCL2L1
+# Reference PMID: SIF file
+BAD	inhibition	BCL2
+# Reference PMID: SIF file
+BAX	inhibition	BCL2
+# Reference PMID: SIF file; 18097445; 18097445
+BAX	stimulation	CYCS
+# Reference PMID: SIF file; 21210296; 21210296
+BAX	stimulation	DIABLO
+# Reference PMID: SIF file
+FOXO3	inhibition	MYC
+# Reference PMID: SIF file
+FOXO3	stimulation	BCL2L11
+# Reference PMID: SIF file
+FOXO3	stimulation	CDKN1B
+# Reference PMID: SIF file
+FOXO3	inhibition	BIRC5_rna
+# Reference PMID: SIF file
+TP53	inhibition	MYC
+# Reference PMID: SIF file
+TP53	stimulation	BAD
+# Reference PMID: SIF file
+TP53	stimulation	BID
+# Reference PMID: SIF file
+TP53	inhibition	BIRC5_rna
+# Reference PMID: SIF file
+TP53	inhibition	BCL2_rna
+# Reference PMID: SIF file
+TP53	stimulation	CDKN1A
+# Reference PMID: SIF file; 22337874; 10935507; 23150757; 22337874; 10935507; 23150757
+MDM2	inhibition	TP53
+# Reference PMID: SIF file
+BIRC5	inhibition	CASP9
+# Reference PMID: SIF file
+BIRC5	inhibition	DIABLO
+# Reference PMID: SIF file
+BIRC5	stimulation	XIAP
+# Reference PMID: SIF file; 9850056; 10587640; 9850056; 10587640
+BIRC5	inhibition	CASP3
+# Reference PMID: SIF file
+BIRC5_rna	stimulation	BIRC5
+# Reference PMID: SIF file
+BCL2L1	inhibition	BCL2L11
+# Reference PMID: SIF file; 17289999; 9463381; 17289999; 9463381
+BCL2L1	inhibition	BAK1
+# Reference PMID: SIF file
+BCL2L1	inhibition	BID
+# Reference PMID: SIF file
+BCL2L1	inhibition	BAX
+# Reference PMID: SIF file
+BCL2L1	inhibition	APAF1
+# Reference PMID: SIF file
+BCL2L1	inhibition	CASP9
+# Reference PMID: SIF file
+BCL2	inhibition	BCL2L11
+# Reference PMID: SIF file
+BCL2	inhibition	BID
+# Reference PMID: SIF file
+BCL2	inhibition	DIABLO
+# Reference PMID: SIF file
+BCL2	inhibition	BAX
+# Reference PMID: SIF file
+BCL2_rna	stimulation	BCL2
+# Reference PMID: SIF file
+CyclinB_CDK1	stimulation	Proliferation
+# Reference PMID: SIF file
+CyclinE_CDK2	stimulation	CyclinB_CDK1
+# Reference PMID: SIF file
+CyclinE_CDK2	inhibition	RB1
+# Reference PMID: SIF file
+CyclinD_CDK4_6	stimulation	CyclinE_CDK2
+# Reference PMID: SIF file
+CyclinD_CDK4_6	inhibition	RB1
+# Reference PMID: SIF file
+CCND1_rna	stimulation	CyclinD_CDK4_6
+# Reference PMID: SIF file
+RB1	inhibition	E2F1
+# Reference PMID: SIF file
+E2F1	stimulation	CyclinB_CDK1
+# Reference PMID: SIF file
+E2F1	stimulation	CCND1_rna
+# Reference PMID: SIF file
+E2F1	stimulation	CyclinE_CDK2
+# Reference PMID: SIF file
+E2F1	stimulation	CDC25A
+# Reference PMID: SIF file
+MYC	stimulation	E2F1
+# Reference PMID: SIF file
+MYC	stimulation	CCND1_rna
+# Reference PMID: SIF file
+MYC	inhibition	CDKN1B
+# Reference PMID: SIF file
+MYC	stimulation	CDC25A
+# Reference PMID: SIF file
+MYC	inhibition	CDKN2A
+# Reference PMID: SIF file
+MYC	inhibition	SMAD3
+# Reference PMID: SIF file
+MYC	inhibition	CDKN1A
+# Reference PMID: SIF file
+MYC	stimulation	CyclinE_CDK2
+# Reference PMID: 14967450; 22693070; 14967450; 22693070
+EGFR	stimulation	STAT3
+# Reference PMID: 11279155; 12354693; 11279155; 12354693
+EGFR	stimulation	ERBB2
+# Reference PMID: 10869359; 10869359
+AKT1	inhibition	BRAF
+# Reference PMID: 31575057; 16982699; 31575057; 16982699
+AKT1	stimulation	CDKN1A
+# Reference PMID: 12058028; 12058028
+MAPK8	stimulation	CDKN1A
+# Reference PMID: 18292944; 18292944
+MDM2	inhibition	CDKN1A
+# Reference PMID: 18570871; 10567572; 18570871; 10567572
+MAPK8	inhibition	BCL2
+# Reference PMID: 17289999; 9463381; 17289999; 9463381
+BCL2	inhibition	BAK1
+# Reference PMID: 11896587; 12531896; 11283254; 9724739; 11896587; 12531896; 11283254; 9724739
+MAPK8	stimulation	TP53
+# Reference PMID: 16151013; 14963330; 16151013; 14963330
+TP53	stimulation	BAX
+# Reference PMID: 19903340; 20596030; 19903340; 20596030
+PTEN	inhibition	AKT1
+# Reference PMID: 15004527; 10529400; 9812896; 15004527; 10529400; 9812896
+AKT1	inhibition	CASP9
+# Reference PMID: 21210296; 21210296
+BAK1	stimulation	DIABLO
+# Reference PMID: 15486195; 18174237; 12818176; 12591950; 18498746; 15486195; 18174237; 12818176; 12591950; 18498746
+MAPK8	stimulation	BCL2L11
+# Reference PMID: 16293724; 11955436; 23151663; 19303846; 16293724; 11955436; 23151663; 19303846
+GSK3B	inhibition	CTNNB1
+# Reference PMID: 14585074; 15657060; 14585074; 15657060
+CASP3	stimulation	CASP9
+# Reference PMID: 22558186; 12717439
+CHEK2	stimulation	E2F1
+# Reference PMID: 15659650
+CHEK1	stimulation	TP53
+# Reference PMID: 15659650; 10710310; 10673501; 10656682; 17339337; 10801407
+CHEK2	stimulation	TP53
+# Reference PMID: 20068082
+CHEK1	inhibition	CDC25A
+# Reference PMID: 12676583; 11298456; 14559997
+CHEK2	inhibition	CDC25A
+# Reference PMID: 19833129; 12383858
+PLK1	stimulation	MDM2
+# Reference PMID: 20626350; 8887554; 17389598
+MAPKAPK2	stimulation	CREB1
+# Reference PMID: 16085715; 15350223; 15070733
+PLK1	inhibition	WEE1
+# Reference PMID: 37596441
+CHEK1	inhibition	PLK1

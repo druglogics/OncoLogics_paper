@@ -1,0 +1,15 @@
+# Python package dependencies for OncoLogics Network Expansion
+# Install with: pip install -r requirements.txt
+
+# Core network analysis
+nekomata>=0.1.0
+networkx>=2.5
+
+# Data manipulation
+pandas>=1.3.0
+
+# Pathway resources
+omnipath>=1.0.0
+
+# Visualization
+graphviz>=0.16
